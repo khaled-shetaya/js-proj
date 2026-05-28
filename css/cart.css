@@ -1,0 +1,112 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    min-height: 1000px;
+}
+header{
+width: 100%;
+height: 90px;
+background-color:rgb(246, 251, 255);
+display: flex;
+align-items: center;
+justify-content: space-between;
+margin-bottom: 40px;
+}
+.logo img{
+    width: 15%;
+    margin-left: 30px;
+}
+.h-container {
+display: flex;
+justify-content: space-between;
+}
+.links{
+    margin-top: 5px;
+    margin-right: 30px;
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+}
+.log{
+    min-width: 50px;
+    display: block;
+    text-decoration: none;
+    padding: 5px;
+    margin: 0 3px;
+    text-align: center;
+    border: solid rgb(92, 92, 244) 1px;
+    border-radius: 5px;
+}
+.reg{
+     min-width: 50px;
+    display: block;
+    text-decoration: none;
+    padding: 5px;
+    margin: 0 3px;
+    text-align: center;
+    border: solid rgb(13, 176, 13) 1px;
+    border-radius: 5px;
+    color:rgb(13, 176, 13);
+}
+.log:hover{
+    background-color: rgb(92, 92, 244);
+    color: white;
+    transition: .7s;
+}
+.reg:hover{
+    background-color: rgb(13, 176, 13);
+    color: white;
+    transition: .7s;
+}
+.logout{
+    color: red;
+    background-color: white;
+    border: .5px solid red;
+    border-radius: 7px;
+}
+.logout:hover{
+    background-color: rgb(218, 4, 4);
+    color: white;
+}
+
+#carts-item{
+     display: flex;
+     margin-bottom: 100px;
+}
+.card{
+    margin-top: 30px;
+    width: 430px;
+    flex-direction: row;
+    height: 215px;
+}
+section{
+    width: 70%;
+    margin: auto;
+}
+.card:hover{
+  transform: scale(1.02,1.02);
+ transition: all .1s ease-in;
+ border: solid 1.2px rgb(222, 30, 13);
+ box-shadow:0px 0px 0px 1px  rgb(205, 5, 5);
+}
+.count{
+    border: solid black .2px;
+    padding: 0px 8px;
+}
+.count-div{
+    margin-left: 100px;
+    margin-top: 10px;
+}
+#shipping{
+    border-top: solid black .5px;
+    margin-top: 20px;
+    margin: auto;
+}
+#shipping p{
+    font-size: 25px;
+    margin-bottom: 35px;
+}
